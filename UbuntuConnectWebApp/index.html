@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu Connect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--Ubuntu container-->
+    <div id="ubuntu-container" class="ubuntu-container">
+        <header id="header" class="header">
+            <h2>UBUNTU CONNECT</h2>
+            <nav id="nav-bar" class="nav-bar">
+                <ul id="nav-tabs" class="nav-bar">
+                    <li href="#Home" >HOME</li>
+                    <li href="#Request">REQUEST</li>
+                    <li href="#Post" >POSTS</li>
+                </ul>
+            </nav>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <ul id="hamburger-menu" class="hamburger-menu">
+                    <li href="#Login">LOGIN</li>
+                    <li href="#SignUp">SIGN-UP</li>
+                    <li>EXIT</li>
+                </ul>
+            </div>
+        </header>
+
+        <!--Center search bar with button after header-->        
+        <div id="search-container" class="search-container">
+            <input type="text" id="search-bar" class="search-bar" placeholder="What do you seek?..."/>
+            <button id="search-btn" class="search-btn">SEARCH</button>
+        </div>
+
+        <!--Categories container to the LHS of the page-->
+        <div id="categories-container" class="categories-container">
+            <section id="category" class="category">
+                <h3>CATEGORY</h3>
+                <ul id="category-list" class="category-list">
+                    <li><a>Music</a></li>
+                    <li><a>Art</a></li>
+                    <li><a>Tech</a></li>
+                    <li><a>Fitness</a></li>
+                    <li><a>Cooking</a></li>
+                    <li><a>Languages</a></li>
+                    <li><a>Tutoring</a></li>
+                </ul>
+            </section>
+        </div>
+
+        <!--Featured Local skills (RHS)-->
+        <div id="featured-container" class="featured-container">
+            <section id="featured-cards" class="featured-cards">
+                <h3>FEATURED LOCAL SKILLS</h3>
+                <div id="skill-card" class="skill-card">
+                    <h3>Guitar Lessons</h3>
+                    <p>By Alex M.</p>
+                    <p>*4.8 . 2km away</p>
+                    <p>R200/hour</p>
+                    <button id="detailsBtn" class="detailsBtn">View Details</button>
+                </div>
+                <div id="skill-card" class="skill-card">
+                    <div id="skill-card" class="skill-card">
+                    <h3>Pottery Workshop</h3>
+                    <p>By Studio Clay</p>
+                    <p>*4.0 . 5km away</p>
+                    <p>R150/hour</p>
+                    <button id="detailsBtn" class="detailsBtn">View Details</button>
+                </div>
+            </section>
+        </div>
+
+        <!--footer-->
+        <footer id="footer" class="footer">
+            <div>
+                <h3>UBUNTU CONNECT</h3>
+                <p>by SOFTSYS®</p>
+                <nav id="footerNav-bar" class="footerNav-bar">
+                    <ul>
+                        <li><a href="#about">ABOUT</a></li>
+                        <li><a href="#terms">TERMS</a></li>
+                        <li><a href="#contact">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
